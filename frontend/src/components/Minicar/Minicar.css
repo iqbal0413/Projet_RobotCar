@@ -1,0 +1,43 @@
+/* ── MiniCar ──────────────────────────────────────── */
+.mini-car {
+  flex-shrink: 0;
+}
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  justify-items: center;
+  gap: 4px 2px;
+  padding: 8px 16px 10px;
+}
+
+/* Front sensor spans all 3 columns, centered above car */
+.sensor--front {
+  grid-column: 1 / 4;
+  grid-row: 1;
+  text-align: center;
+}
+
+/* Left / Right on row 2, flanking the car */
+.sensor--left  { grid-column: 1; grid-row: 2; }
+.sensor--right { grid-column: 3; grid-row: 2; }
+
+.sensor-car-wrap {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.car-svg {
+  width: 40px;
+  height: 66px;
+}
+
+.sensor {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+}
